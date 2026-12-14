@@ -1,3 +1,7 @@
 **/.ipynb_checkpoints/
 __pycache__/
 *.pyc
+.virtual_documents/
+anaconda_projects/
+**/anaconda_projects/
+CodSoft_offer_letter.pdf
